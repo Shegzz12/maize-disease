@@ -1,32 +1,32 @@
 {
   "0": {
+    "label": "grasshopper",
     "problem": "grasshopper",
     "cultural_biological": "Encourage natural predators such as birds and spiders, till soil after harvest to destroy egg pods, and use row covers on young seedlings during peak activity periods.",
     "chemical_direct": "Apply Malathion, Carbaryl, or Lambda-Cyhalothrin directly to affected foliage when populations are high."
   },
   "1": {
-    "problem": "healthy",
-    "cultural_biological": "No signs of disease or pest damage detected. Continue routine field monitoring, proper spacing, and good crop hygiene.",
-    "chemical_direct": "No chemical treatment required at this time."
-  },
-  "2": {
+    "label": "leaf beetle",
     "problem": "leaf beetle",
     "cultural_biological": "Handpick beetles on small plots, deploy yellow sticky traps, and rotate crops to break the pest's life cycle.",
     "chemical_direct": "Apply Carbaryl, Bifenthrin, or a neem-based insecticide to affected leaves."
   },
-  "3": {
-    "problem": "maize ear rot",
-    "cultural_biological": "Harvest promptly at maturity, dry cobs quickly to lower moisture content, and rotate with non-cereal crops to reduce fungal spore buildup in the soil.",
-    "chemical_direct": "Apply a labeled fungicide such as Propiconazole or Azoxystrobin at silking if disease pressure is high, and discard visibly rotten cobs before storage."
-  },
-  "4": {
+  "2": {
+    "label": "maize fall armyworm",
     "problem": "maize fall armyworm",
     "cultural_biological": "Scout whorls regularly, handpick egg masses and young larvae, and conserve natural enemies like parasitic wasps.",
     "chemical_direct": "Apply Emamectin Benzoate, Chlorantraniliprole, or a Bt-based spray directly into the whorl."
   },
-  "5": {
+  "3": {
+    "label": "maize stem borer",
     "problem": "maize stem borer",
     "cultural_biological": "Plant early in the season, destroy and remove crop residues after harvest, and use resistant maize varieties where available.",
     "chemical_direct": "Apply granular Carbofuran or a foliar Lambda-Cyhalothrin spray into the whorl at the first sign of infestation."
+  },
+  "4": {
+    "label": "no_pest",
+    "problem": "No pest detected",
+    "cultural_biological": "No pest detected in this image. Continue routine field scouting and good crop hygiene.",
+    "chemical_direct": "No chemical treatment required at this time."
   }
 }
