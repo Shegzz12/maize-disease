@@ -7,3 +7,4 @@ torch>=2.0.0
 torchvision>=0.15.0
 gunicorn
 onnxruntime>=1.16.0
+numpy
